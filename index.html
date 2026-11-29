@@ -55,7 +55,7 @@ i.fa-solid,i.fa-brands{line-height:1}
 /* Header */
 header.top{position:sticky;top:0;z-index:10;background:rgba(11,15,25,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--edge)}
 header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:66px}
-.brand{font-family:var(--head);font-weight:800;font-size:1.1rem;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;gap:10px}
+.brand{font-family:var(--head);font-weight:800;font-size:1.25rem;letter-spacing:-.01em;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;gap:10px}
 .brand i{color:var(--cyan);filter:drop-shadow(0 0 8px rgba(0,242,254,.7))}
 .brand:hover{color:var(--cyan)}
 nav{display:flex;align-items:center}
@@ -64,11 +64,15 @@ nav a:hover{color:var(--cyan)}
 nav a.cta-nav{background:var(--grad);color:#04101c;padding:9px 18px;border-radius:10px;font-weight:600;box-shadow:0 0 22px rgba(0,242,254,.25)}
 nav a.cta-nav:hover{color:#04101c;transform:translateY(-2px) scale(1.04);box-shadow:0 0 30px rgba(0,242,254,.5)}
 @media(max-width:760px){nav a:not(.cta-nav){display:none}}
+@media(max-width:520px){.brand{font-size:1rem}.brand i{display:none}}
 
 /* Hero */
 .hero{padding:120px 0 80px;position:relative}
 .hero::before{content:"";position:absolute;left:-120px;top:20px;width:520px;height:520px;background:radial-gradient(circle,rgba(0,242,254,.13),transparent 65%);pointer-events:none;z-index:-1}
-.hero h1{font-family:var(--head);font-weight:800;font-size:clamp(2.7rem,6.6vw,5rem);line-height:1.02;letter-spacing:-.025em;margin:0 0 30px;max-width:14ch;text-shadow:0 0 60px rgba(59,130,246,.35)}
+.hero h1.name{font-family:var(--head);font-weight:800;font-size:clamp(2.6rem,7.2vw,5.4rem);line-height:1.02;letter-spacing:-.03em;margin:0 0 18px;max-width:none;color:#fff;text-shadow:0 0 70px rgba(0,242,254,.35)}
+.hero .role{font-family:var(--head);font-weight:700;font-size:clamp(1.25rem,2.6vw,1.75rem);line-height:1.3;margin:0 0 22px;color:var(--cyan);text-shadow:0 0 24px rgba(0,242,254,.4)}
+.hero .reach{margin:0 0 56px}
+.hero .tagline{font-family:var(--head);font-weight:700;font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;letter-spacing:-.01em;margin:0 0 18px;max-width:30ch;color:var(--ink)}
 .hero p.lede{font-size:1.2rem;color:var(--muted);max-width:62ch;margin:0 0 40px}
 .btns{display:flex;gap:16px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid var(--edge-hot);color:var(--cyan);background:rgba(0,242,254,.05);transition:all .3s var(--ease)}
@@ -102,6 +106,12 @@ nav a.cta-nav:hover{color:#04101c;transform:translateY(-2px) scale(1.04);box-sha
 .stop h3{font-family:var(--head);font-size:1.25rem;margin:4px 0 6px;line-height:1.25}
 .stop p{margin:0;font-size:.96rem;color:var(--muted)}
 .stop.next h3{color:var(--cyan)}
+.stop ul{list-style:none;margin:16px 0 0;padding:0}
+.stop li{position:relative;padding-left:20px;margin-bottom:8px;font-size:.92rem;line-height:1.45;color:var(--ink);opacity:.9}
+.stop li::before{content:"";position:absolute;left:0;top:.5em;width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px rgba(0,242,254,.8)}
+.stop li a{color:var(--cyan);text-decoration:none}
+.stop li a:hover{text-decoration:underline}
+
 @media(max-width:800px){
   .stops{grid-template-columns:1fr;gap:34px}
   .stops::before{left:8px;top:0;bottom:0;width:4px;height:auto;animation:none}
@@ -224,7 +234,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem;border-top:1px solid v
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top"><i class="fa-solid fa-database" aria-hidden="true"></i>Tulasi Sri Bharathi</a>
+    <a class="brand" href="#top"><i class="fa-solid fa-database" aria-hidden="true"></i>Tulasi Sri Bharathi Vavilala</a>
     <nav aria-label="Primary">
       <a href="#impact">Impact</a>
       <a href="#work">Case studies</a>
@@ -241,20 +251,43 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem;border-top:1px solid v
 
 <!-- HERO -->
 <div class="hero">
-  <h1>Data you can trust, built to answer questions.</h1>
-  <p class="lede">I’m Tulasi, a Senior Data Engineer and BI Specialist at Deloitte Consulting. I design cloud data pipelines on BigQuery and Snowflake, validate healthcare data against FHIR and HL7, and ship executive dashboards and GenAI analytics that business leaders actually use. I’m now building toward AI engineering: agentic workflows and RAG on top of well-governed data.</p>
+  <h1 class="name">Tulasi Sri Bharathi Vavilala</h1>
+  <p class="role">Senior Data Engineer &amp; BI Specialist · Deloitte Consulting</p>
+  <p class="reach">
+    <a href="mailto:bharathivavilala2001@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>bharathivavilala2001@gmail.com</a>
+    <a href="https://www.linkedin.com/in/tulasi-sri-bharathi-vavilala/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
+    <span class="item"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Hyderabad, India</span>
+  </p>
+  <p class="tagline">Data you can trust, built to answer questions.</p>
+  <p class="lede">At Deloitte Consulting, I design cloud data pipelines on BigQuery and Snowflake, validate healthcare data against FHIR and HL7, and ship executive dashboards and GenAI analytics that business leaders actually use. I’m now building toward AI engineering: agentic workflows and RAG on top of well-governed data.</p>
   <div class="btns">
     <a class="btn primary" href="#work"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i>See my work</a>
-    <a class="btn ghost" href="https://www.linkedin.com/in/tulasi-sri-bharathi-vavilala/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
-    <a class="btn ghost" href="mailto:bharathivavilala2001@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email me</a>
   </div>
 
   <div class="lineage" aria-label="Career progression">
     <div class="stops">
-      <div class="stop"><div class="when">2022</div><h3>Enterprise BI</h3><p>Tableau at global scale, with performance tuning and L1/L2 support.</p></div>
-      <div class="stop"><div class="when">2025</div><h3>Warehouse + GenAI</h3><p>Snowflake views, Power BI and a Cortex Analyst chatbot.</p></div>
-      <div class="stop"><div class="when">2026</div><h3>Data engineering lead</h3><p>BigQuery ETL and FHIR validation for healthcare, leading a team.</p></div>
-      <div class="stop next"><div class="when">Next</div><h3>AI engineering</h3><p>Agentic AI, RAG and LLM evaluation on governed data.</p></div>
+      <div class="stop"><div class="when">2022–2025</div><h3>Enterprise BI</h3><p>Tableau and Power BI dashboarding at global scale, with performance tuning and L1/L2 support.</p>
+        <ul>
+          <li>Led a 2,000+ workbook Tableau migration with zero critical errors</li>
+          <li>Cut an executive dashboard’s load time from 15s to 5s</li>
+          <li>Monitored 45+ automated data pipelines, round the clock</li>
+        </ul></div>
+      <div class="stop"><div class="when">2025</div><h3>Warehouse + GenAI</h3><p>Snowflake views, Power BI and a Cortex Analyst chatbot.</p>
+        <ul>
+          <li>Cortex chatbot at 99% data accuracy</li>
+          <li>15 Power BI dashboards built, a 13-dashboard suite redesigned, 29 Snowflake views</li>
+          <li>Led and mentored 5+ team members</li>
+        </ul></div>
+      <div class="stop"><div class="when">2026</div><h3>Data engineering lead</h3><p>BigQuery ETL and FHIR validation for healthcare, leading a team.</p>
+        <ul>
+          <li>12+ BigQuery ETL pipelines</li>
+          <li>60+ FHIR validation scripts across 6 clinical resources</li>
+          <li>Mentored 5 developers through Go-Live</li>
+        </ul></div>
+      <div class="stop next"><div class="when">Next</div><h3>AI engineering</h3><p>Agentic AI, RAG and LLM evaluation on governed data.</p>
+        <ul>
+          <li><a href="#lab">See what I’m building in the AI lab</a></li>
+        </ul></div>
     </div>
   </div>
 </div>
@@ -265,7 +298,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem;border-top:1px solid v
   <p class="sub">Numbers from real enterprise engagements across Healthcare &amp; Life Sciences, Technology, Media &amp; Telecom, and Construction.</p>
   <div class="record">
     <div class="metric"><span class="ico"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></span><span class="num">12+</span><span class="lbl">pipelines</span><p>BigQuery ETL pipelines, with 60+ FHIR validation scripts across 6 clinical resources.</p></div>
-    <div class="metric good"><span class="ico"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></span><span class="num">99%</span><span class="lbl">accuracy</span><p>Snowflake Cortex GenAI chatbot with 195+ verified and 390+ validation queries, recognised at a 3,000+ employee town hall.</p></div>
+    <div class="metric good"><span class="ico"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></span><span class="num">99%</span><span class="lbl">accuracy</span><p>Contributed to a Snowflake Cortex GenAI chatbot by developing, testing and validating 195+ verified and 390+ validation queries. Recognised at a 3,000+ employee town hall.</p></div>
     <div class="metric"><span class="ico"><i class="fa-solid fa-table-columns" aria-hidden="true"></i></span><span class="num">2,000+</span><span class="lbl">workbooks</span><p>Tableau split migration across 4 servers with zero critical errors and sign-off from 200+ stakeholders.</p></div>
     <div class="metric good"><span class="ico"><i class="fa-solid fa-bolt" aria-hidden="true"></i></span><span class="num">15s to 5s</span><span class="lbl">load time</span><p>Executive dashboard load time cut by 50%, which earned a company Applause Award.</p></div>
     <div class="metric"><span class="ico"><i class="fa-solid fa-users" aria-hidden="true"></i></span><span class="num">15+</span><span class="lbl">developers</span><p>Mentored across five engagements, including sub-teams of 3 to 6 people.</p></div>
@@ -293,7 +326,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem;border-top:1px solid v
     <div class="tag">Healthcare &amp; Life Sciences · BI Developer &amp; Data Engineer · 2025–2026</div>
     <dl>
       <dt>Problem</dt><dd>Business users needed answers from governed data without waiting on an analyst or writing SQL.</dd>
-      <dt>Approach</dt><dd>Built a natural-language chatbot on Snowflake Cortex Analyst and Semantic Views. Curated 195+ verified queries and 390+ validation queries to test it before release.</dd>
+      <dt>Approach</dt><dd>Contributed to a natural-language chatbot on Snowflake Cortex Analyst and Semantic Views. Developed, tested and validated 195+ verified queries and 390+ validation queries before release.</dd>
       <dt>Result</dt><dd>99% data accuracy, recognition at a 3,000+ employee town hall, and a launch on the client’s public website.</dd>
     </dl>
     <div class="chips"><span class="chip">Snowflake Cortex Analyst</span><span class="chip">Semantic Views</span><span class="chip">GenAI</span><span class="chip">Evaluation queries</span></div>
@@ -320,7 +353,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem;border-top:1px solid v
   </div>
 
   <div class="job">
-    <div class="meta">Mar 2026 – Present</div>
+    <div class="meta">Mar 2026 – Sep 2026</div>
     <div>
       <h3>Senior Data Engineer, GCP / BigQuery</h3>
       <p class="org">Consultant (L35) · Healthcare &amp; Life Sciences</p>
@@ -338,9 +371,9 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem;border-top:1px solid v
       <h3>BI Developer &amp; Data Engineer, Power BI / Snowflake</h3>
       <p class="org">Consultant (L35) · Healthcare &amp; Life Sciences</p>
       <ul>
-        <li>Built a Snowflake Cortex GenAI chatbot (195+ verified and 390+ validation queries, 99% accuracy).</li>
-        <li>Developed 20 Power BI dashboards and architected 29 Snowflake views for executive reporting.</li>
-        <li>Led and mentored 2 team members across GenAI and BI workstreams, owning the Voice of Customer deliverable.</li>
+        <li>Contributed to a Snowflake Cortex GenAI chatbot by developing, testing and validating 195+ verified and 390+ validation queries (99% accuracy).</li>
+        <li>Built 15 Power BI dashboards (11 Monthly Operational Review and 4 Scorecard), redesigned a 13-dashboard Hub Series suite, and architected 29 Snowflake views for executive reporting.</li>
+        <li>Led and mentored 5+ team members across GenAI and BI workstreams, owning the Voice of Customer deliverable.</li>
       </ul>
     </div>
   </div>
@@ -368,7 +401,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem;border-top:1px solid v
   <div class="skills">
     <div class="skill"><span class="ico"><i class="fa-solid fa-cloud" aria-hidden="true"></i></span><h3>Cloud data platforms</h3><p>Google BigQuery, Snowflake, GCP, Cloud Dataflow, Azure fundamentals</p></div>
     <div class="skill"><span class="ico"><i class="fa-solid fa-sitemap" aria-hidden="true"></i></span><h3>Data engineering</h3><p>ETL/ELT design, data modelling, STTM mapping, validation frameworks, performance tuning, Apache Airflow</p></div>
-    <div class="skill"><span class="ico"><i class="fa-solid fa-code" aria-hidden="true"></i></span><h3>Languages</h3><p>SQL (advanced), Python, YAML, C, C++</p></div>
+    <div class="skill"><span class="ico"><i class="fa-solid fa-code" aria-hidden="true"></i></span><h3>Languages</h3><p>SQL (intermediate), Python, YAML, C, C++</p></div>
     <div class="skill"><span class="ico"><i class="fa-solid fa-chart-column" aria-hidden="true"></i></span><h3>BI and visualisation</h3><p>Power BI (Desktop and Service), Tableau (Desktop and Server)</p></div>
     <div class="skill"><span class="ico"><i class="fa-solid fa-people-group" aria-hidden="true"></i></span><h3>Delivery and leadership</h3><p>Offshore team leadership, mentoring, stakeholder management, UAT, Go-Live and hypercare ownership, Git, Agile/Scrum</p></div>
     <div class="skill growing"><span class="ico"><i class="fa-solid fa-brain" aria-hidden="true"></i></span><h3>AI, currently deepening</h3><p>Hands-on with Snowflake Cortex Analyst and Semantic Views. Building depth in agentic AI, RAG, embeddings and LLM evaluation.</p></div>
@@ -383,7 +416,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem;border-top:1px solid v
     <!-- REPLACE each card with a real GitHub link and demo once built -->
     <article><span class="status">Building next</span><h3><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i>RAG over FHIR documentation</h3><p>Chunking, embeddings and retrieval with measured recall, so answers cite their source.</p></article>
     <article><span class="status">Building next</span><h3><i class="fa-solid fa-robot" aria-hidden="true"></i>Agentic data-quality assistant</h3><p>An agent that runs validation SQL, explains mismatches and proposes fixes, with a human approving changes.</p></article>
-    <article><span class="status">Building next</span><h3><i class="fa-solid fa-gauge-high" aria-hidden="true"></i>LLM evaluation harness</h3><p>Turning verified-query sets, like the one behind my Cortex chatbot, into a repeatable accuracy benchmark.</p></article>
+    <article><span class="status">Building next</span><h3><i class="fa-solid fa-gauge-high" aria-hidden="true"></i>LLM evaluation harness</h3><p>Turning verified-query sets, like the one I validated for a Cortex chatbot, into a repeatable accuracy benchmark.</p></article>
   </div>
 </section>
 
