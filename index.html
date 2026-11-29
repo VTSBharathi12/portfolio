@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0B0F19">
 <title>Tulasi Sri Bharathi Vavilala | Senior Data Engineer &amp; BI Specialist</title>
 <meta name="description" content="Senior Data Engineer and BI Specialist building trusted cloud data platforms (BigQuery, Snowflake), healthcare FHIR pipelines and GenAI analytics. Moving into AI engineering.">
 <meta property="og:title" content="Tulasi Sri Bharathi Vavilala | Senior Data Engineer &amp; BI Specialist">
@@ -11,122 +13,211 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%8A%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 <style>
 :root{
-  --bg:#EEF2F7; --surface:#FFFFFF; --ink:#13203A; --muted:#51607A; --line:#CBD5E3;
-  --accent:#2548E8; --accent-soft:#E2E8FF; --amber:#B86E00; --amber-soft:#FFF0D6;
+  --bg:#0B0F19; --bg2:#0F172A;
+  --glass:rgba(30,41,59,.5); --glass-strong:rgba(30,41,59,.72);
+  --edge:rgba(255,255,255,.08); --edge-hot:rgba(0,242,254,.5);
+  --ink:#E8EEF8; --muted:#97A6BF;
+  --cyan:#00F2FE; --blue:#3B82F6; --green:#10B981;
+  --grad:linear-gradient(120deg,#00F2FE,#3B82F6);
+  --ease:cubic-bezier(.4,0,.2,1);
   --head:'Bricolage Grotesque','Segoe UI',Arial,sans-serif;
   --body:'IBM Plex Sans','Segoe UI',Arial,sans-serif;
 }
-@media (prefers-color-scheme:dark){
-  :root{--bg:#0F1626; --surface:#17203A; --ink:#E8EDF7; --muted:#9AA8C4; --line:#2B3858;
-        --accent:#8FA6FF; --accent-soft:#222F5C; --amber:#F2B04A; --amber-soft:#3A2E14;}
-}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
-a{color:var(--accent)}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
-.brand{font-family:var(--head);font-weight:700;text-decoration:none;color:var(--ink)}
-nav a{margin-left:22px;text-decoration:none;color:var(--muted);font-size:15px;font-weight:500}
-nav a:hover{color:var(--ink)}
-@media(max-width:700px){nav a:not(.cta-nav){display:none}}
-.cta-nav{background:var(--accent);color:#fff;padding:8px 16px;border-radius:8px}
-@media (prefers-color-scheme:dark){.cta-nav{color:#0F1626}}
-.cta-nav:hover{color:#fff;filter:brightness(1.1)}
+html{scroll-behavior:smooth;color-scheme:dark}
+body{
+  margin:0;color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65;
+  background-color:var(--bg);
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:52px 52px;
+  background-attachment:fixed;
+}
+/* ambient glow fields behind the grid content */
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(900px 520px at 8% -6%,rgba(0,242,254,.14),transparent 62%),
+    radial-gradient(800px 560px at 96% 18%,rgba(59,130,246,.16),transparent 62%),
+    radial-gradient(900px 600px at 40% 108%,rgba(16,185,129,.11),transparent 62%);
+}
+::selection{background:rgba(0,242,254,.3)}
+a{color:var(--cyan);transition:all .3s var(--ease)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+i.fa-solid,i.fa-brands{line-height:1}
+
+/* Header */
+header.top{position:sticky;top:0;z-index:10;background:rgba(11,15,25,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--edge)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:66px}
+.brand{font-family:var(--head);font-weight:800;font-size:1.1rem;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;gap:10px}
+.brand i{color:var(--cyan);filter:drop-shadow(0 0 8px rgba(0,242,254,.7))}
+.brand:hover{color:var(--cyan)}
+nav{display:flex;align-items:center}
+nav a{margin-left:26px;text-decoration:none;color:var(--muted);font-size:15px;font-weight:500;transition:all .3s var(--ease)}
+nav a:hover{color:var(--cyan)}
+nav a.cta-nav{background:var(--grad);color:#04101c;padding:9px 18px;border-radius:10px;font-weight:600;box-shadow:0 0 22px rgba(0,242,254,.25)}
+nav a.cta-nav:hover{color:#04101c;transform:translateY(-2px) scale(1.04);box-shadow:0 0 30px rgba(0,242,254,.5)}
+@media(max-width:760px){nav a:not(.cta-nav){display:none}}
 
 /* Hero */
-.hero{padding:88px 0 56px}
-.hero h1{font-family:var(--head);font-weight:700;font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.04;letter-spacing:-.02em;margin:0 0 24px;max-width:15ch}
-.hero p.lede{font-size:1.2rem;color:var(--muted);max-width:60ch;margin:0 0 32px}
-.btns{display:flex;gap:14px;flex-wrap:wrap}
-.btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
-.btn.primary{background:var(--accent);color:#fff}
-@media (prefers-color-scheme:dark){.btn.primary{color:#0F1626}}
-.btn.ghost{color:var(--accent)}
-.btn:hover{filter:brightness(1.08)}
+.hero{padding:120px 0 80px;position:relative}
+.hero::before{content:"";position:absolute;left:-120px;top:20px;width:520px;height:520px;background:radial-gradient(circle,rgba(0,242,254,.13),transparent 65%);pointer-events:none;z-index:-1}
+.hero h1{font-family:var(--head);font-weight:800;font-size:clamp(2.7rem,6.6vw,5rem);line-height:1.02;letter-spacing:-.025em;margin:0 0 30px;max-width:14ch;text-shadow:0 0 60px rgba(59,130,246,.35)}
+.hero p.lede{font-size:1.2rem;color:var(--muted);max-width:62ch;margin:0 0 40px}
+.btns{display:flex;gap:16px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid var(--edge-hot);color:var(--cyan);background:rgba(0,242,254,.05);transition:all .3s var(--ease)}
+.btn:hover{transform:translateY(-3px) scale(1.04);background:rgba(0,242,254,.12);box-shadow:0 0 28px rgba(0,242,254,.3)}
+.btn.primary{border:0;color:#04101c;background:linear-gradient(120deg,#00F2FE,#3B82F6,#10B981,#00F2FE);background-size:300% 100%;background-position:0 0;box-shadow:0 0 30px rgba(0,242,254,.35)}
+.btn.primary:hover{background-position:100% 0;color:#04101c;box-shadow:0 0 42px rgba(0,242,254,.6)}
 
-/* Career lineage: the one memorable element */
-.lineage{margin-top:64px;position:relative;padding-top:30px}
-.lineage::before{content:"";position:absolute;left:0;top:38px;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--amber));animation:draw 1.6s .2s ease-out forwards}
+/* Career lineage: fiber-optic cable */
+.lineage{margin-top:96px}
+.stops{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;position:relative}
+.stops::before{ /* the cable */
+  content:"";position:absolute;left:0;top:8px;height:4px;width:0;border-radius:4px;
+  background:linear-gradient(90deg,#3B82F6 0%,#00F2FE 38%,#10B981 72%,#00F2FE 100%);
+  box-shadow:0 0 10px rgba(0,242,254,.9),0 0 26px rgba(59,130,246,.7);
+  animation:draw 1.8s .2s var(--ease) forwards;
+}
+.stops::after{ /* light pulse travelling along the cable */
+  content:"";position:absolute;left:0;top:7px;height:6px;width:110px;border-radius:6px;opacity:0;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.95),transparent);
+  filter:blur(1px);animation:pulse 4.5s 2.2s linear infinite;
+}
 @keyframes draw{to{width:100%}}
-.stops{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.stop{position:relative;padding-top:26px}
-.stop::before{content:"";position:absolute;left:0;top:-1px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
-.stop.next::before{border-color:var(--amber);border-style:dashed}
-.stop .when{font-weight:600;font-size:.9rem;color:var(--muted)}
-.stop h3{font-family:var(--head);font-size:1.15rem;margin:2px 0 4px;line-height:1.25}
-.stop p{margin:0;font-size:.95rem;color:var(--muted)}
-@media(max-width:800px){.stops{grid-template-columns:1fr 1fr}.lineage::before{display:none}.stop::before{display:none}.stop{padding-top:0;border-top:3px solid var(--accent);padding-top:12px}.stop.next{border-color:var(--amber)}}
-@media(prefers-reduced-motion:reduce){.lineage::before{animation:none;width:100%}html{scroll-behavior:auto}}
+@keyframes pulse{0%{left:-10%;opacity:0}8%{opacity:1}92%{opacity:1}100%{left:100%;opacity:0}}
+.stop{position:relative;padding-top:44px;transition:all .3s var(--ease)}
+.stop::before{content:"";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--bg);border:3px solid var(--blue);box-shadow:0 0 14px rgba(59,130,246,.9);z-index:1}
+.stop:nth-child(2)::before{border-color:#22C6E8;box-shadow:0 0 14px rgba(34,198,232,.9)}
+.stop:nth-child(3)::before{border-color:var(--green);box-shadow:0 0 14px rgba(16,185,129,.9)}
+.stop.next::before{border-color:var(--cyan);background:var(--cyan);box-shadow:0 0 0 0 rgba(0,242,254,.7),0 0 26px rgba(0,242,254,1);animation:beacon 2.2s ease-out infinite}
+@keyframes beacon{0%{box-shadow:0 0 0 0 rgba(0,242,254,.65),0 0 26px rgba(0,242,254,1)}100%{box-shadow:0 0 0 22px rgba(0,242,254,0),0 0 26px rgba(0,242,254,1)}}
+.stop .when{font-weight:600;font-size:.9rem;color:var(--cyan);letter-spacing:.02em}
+.stop h3{font-family:var(--head);font-size:1.25rem;margin:4px 0 6px;line-height:1.25}
+.stop p{margin:0;font-size:.96rem;color:var(--muted)}
+.stop.next h3{color:var(--cyan)}
+@media(max-width:800px){
+  .stops{grid-template-columns:1fr;gap:34px}
+  .stops::before{left:8px;top:0;bottom:0;width:4px;height:auto;animation:none}
+  .stops::after{display:none}
+  .stop{padding:0 0 0 46px}
+  .stop::before{top:2px}
+}
 
 /* Sections */
-section{padding:72px 0;border-top:1px solid var(--line)}
-h2{font-family:var(--head);font-size:clamp(1.8rem,3.6vw,2.5rem);letter-spacing:-.01em;margin:0 0 12px;line-height:1.15}
-.sub{color:var(--muted);max-width:62ch;margin:0 0 40px}
+section{padding:120px 0 100px;border-top:1px solid var(--edge);scroll-margin-top:66px}
+h2{font-family:var(--head);font-weight:800;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.015em;margin:0 0 16px;line-height:1.12;display:flex;align-items:center;gap:16px}
+h2 i{display:inline-grid;place-items:center;width:46px;height:46px;font-size:1.1rem;border-radius:12px;color:var(--cyan);background:rgba(0,242,254,.08);border:1px solid rgba(0,242,254,.3);box-shadow:0 0 22px rgba(0,242,254,.2);flex:none}
+.sub{color:var(--muted);max-width:64ch;margin:0 0 56px}
 
-/* Delivery record table */
-.record{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.record th,.record td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}
-.record tr:last-child td,.record tr:last-child th{border-bottom:0}
-.record th{width:34%;font-family:var(--head);font-size:1.15rem;font-weight:700}
-.record td{color:var(--muted)}
-@media(max-width:700px){.record th,.record td{display:block;width:100%;padding:10px 16px}.record th{padding-bottom:0}}
+/* Shared glass card + hover */
+.glass,.case,.skill,.lab article,.certs li,.job,.metric{
+  background:var(--glass);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border:1px solid var(--edge);border-radius:18px;
+  transition:all .3s var(--ease);
+}
+.case:hover,.skill:hover,.lab article:hover,.certs li:hover,.job:hover,.metric:hover{
+  transform:translateY(-6px);border-color:var(--edge-hot);
+  box-shadow:0 14px 44px rgba(0,0,0,.4),0 0 32px rgba(0,242,254,.18);
+}
+
+/* Delivery record as metric cards */
+.record{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+.metric{padding:30px 28px;position:relative;overflow:hidden;grid-column:span 2}
+.metric:nth-child(n+4){grid-column:span 3}
+.metric::after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;background:radial-gradient(circle,rgba(59,130,246,.22),transparent 65%);pointer-events:none}
+.metric.good::after{background:radial-gradient(circle,rgba(16,185,129,.28),transparent 65%)}
+.metric .ico{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:10px;margin-bottom:20px;color:var(--cyan);background:rgba(0,242,254,.08);border:1px solid rgba(0,242,254,.25);font-size:1rem}
+.metric.good .ico{color:var(--green);background:rgba(16,185,129,.1);border-color:rgba(16,185,129,.35)}
+.metric .num{display:block;font-family:var(--head);font-weight:800;font-size:clamp(2.6rem,5vw,3.8rem);line-height:1;letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 18px rgba(0,242,254,.25))}
+.metric.good .num{background:linear-gradient(120deg,#34F5B4,#10B981);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 0 18px rgba(16,185,129,.35))}
+.metric .lbl{display:block;font-family:var(--head);font-weight:700;font-size:1.1rem;margin:8px 0 12px}
+.metric p{margin:0;color:var(--muted);font-size:.97rem}
+@media(max-width:900px){.record{grid-template-columns:1fr 1fr}.metric,.metric:nth-child(n+4){grid-column:span 1}.metric:last-child{grid-column:span 2}}
+@media(max-width:600px){.record{grid-template-columns:1fr}.metric:last-child{grid-column:span 1}}
 
 /* Case studies */
-.case{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:32px;margin-bottom:28px}
-.case h3{font-family:var(--head);font-size:1.5rem;margin:0 0 4px}
-.case .tag{color:var(--amber);font-weight:600;font-size:.92rem;margin-bottom:18px}
-.case dl{display:grid;grid-template-columns:130px 1fr;gap:12px 24px;margin:0}
-.case dt{font-weight:600}
-.case dd{margin:0;color:var(--muted)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.chip{background:var(--accent-soft);color:var(--accent);padding:4px 12px;border-radius:99px;font-size:.88rem;font-weight:500}
-@media(max-width:640px){.case{padding:22px}.case dl{grid-template-columns:1fr;gap:2px}.case dd{margin-bottom:12px}}
+.case{padding:42px;margin-bottom:34px;position:relative;overflow:hidden}
+.case::before{content:"";position:absolute;left:-90px;bottom:-110px;width:360px;height:360px;background:radial-gradient(circle,rgba(0,242,254,.1),transparent 65%);pointer-events:none;transition:all .3s var(--ease)}
+.case:hover::before{background:radial-gradient(circle,rgba(0,242,254,.2),transparent 65%)}
+.case h3{font-family:var(--head);font-weight:800;font-size:1.65rem;margin:0 0 6px;display:flex;align-items:center;gap:14px;line-height:1.2}
+.case h3 i{color:var(--cyan);font-size:1.25rem;filter:drop-shadow(0 0 10px rgba(0,242,254,.6))}
+.case .tag{color:var(--muted);font-weight:500;font-size:.93rem;margin-bottom:28px}
+.case dl{display:grid;grid-template-columns:130px 1fr;gap:18px 28px;margin:0;position:relative}
+.case dt{font-family:var(--head);font-weight:700;color:var(--muted)}
+.case dt:nth-of-type(2){color:var(--blue)}
+.case dt:nth-of-type(3){color:var(--green)}
+.case dd{margin:0;color:var(--ink);opacity:.86}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;position:relative}
+.chip{background:rgba(59,130,246,.12);color:#9CC2FF;border:1px solid rgba(59,130,246,.3);padding:5px 14px;border-radius:99px;font-size:.88rem;font-weight:500;transition:all .3s var(--ease)}
+.chip:hover{background:rgba(0,242,254,.12);color:var(--cyan);border-color:var(--edge-hot);transform:translateY(-2px)}
+@media(max-width:680px){.case{padding:26px}.case dl{grid-template-columns:1fr;gap:2px}.case dd{margin-bottom:16px}}
 
 /* Experience */
-.job{display:grid;grid-template-columns:200px 1fr;gap:8px 32px;padding:26px 0;border-bottom:1px solid var(--line)}
-.job:last-child{border-bottom:0}
-.job .meta{color:var(--muted);font-size:.95rem}
-.job h3{font-family:var(--head);font-size:1.25rem;margin:0}
-.job .org{color:var(--muted);margin:0 0 10px}
-.job ul{margin:0;padding-left:20px;color:var(--muted)}
-.job li{margin-bottom:6px}
-@media(max-width:700px){.job{grid-template-columns:1fr}}
+.job{display:grid;grid-template-columns:200px 1fr;gap:10px 36px;padding:34px;margin-bottom:24px}
+.job .meta{color:var(--cyan);font-size:.95rem;font-weight:600;display:flex;gap:10px;align-items:flex-start}
+.job .meta::before{content:"\f073";font-family:"Font Awesome 6 Free";font-weight:900;color:var(--muted)}
+.job h3{font-family:var(--head);font-weight:700;font-size:1.3rem;margin:0}
+.job .org{color:var(--muted);margin:2px 0 14px}
+.job ul{margin:0;padding-left:20px;color:var(--ink)}
+.job li{margin-bottom:9px;opacity:.86}
+.job li::marker{color:var(--cyan)}
+@media(max-width:760px){.job{grid-template-columns:1fr;padding:24px}}
 
 /* Skills */
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.skill{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px}
-.skill h3{font-family:var(--head);margin:0 0 10px;font-size:1.1rem}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px}
+.skill{padding:30px}
+.skill .ico{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;margin-bottom:18px;color:var(--cyan);background:rgba(0,242,254,.08);border:1px solid rgba(0,242,254,.25)}
+.skill h3{font-family:var(--head);font-weight:700;margin:0 0 10px;font-size:1.2rem}
 .skill p{margin:0;color:var(--muted);font-size:.97rem}
-.skill.growing{border-style:dashed;border-color:var(--amber);background:var(--amber-soft)}
+.skill.growing{border-color:rgba(16,185,129,.4);background:linear-gradient(160deg,rgba(16,185,129,.14),rgba(30,41,59,.5))}
+.skill.growing .ico{color:var(--green);background:rgba(16,185,129,.12);border-color:rgba(16,185,129,.4)}
+.skill.growing:hover{border-color:rgba(16,185,129,.8);box-shadow:0 14px 44px rgba(0,0,0,.4),0 0 32px rgba(16,185,129,.25)}
 
 /* Lab */
-.lab{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.lab article{border:2px dashed var(--line);border-radius:12px;padding:22px}
-.lab .status{display:inline-block;font-weight:600;font-size:.85rem;color:var(--amber);margin-bottom:6px}
-.lab h3{font-family:var(--head);margin:0 0 8px;font-size:1.2rem;line-height:1.25}
+.lab{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px}
+.lab article{padding:30px;border-style:dashed;border-color:rgba(255,255,255,.18)}
+.lab .status{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.85rem;color:var(--green);margin-bottom:14px}
+.lab .status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);animation:blink 2s ease-in-out infinite}
+@keyframes blink{50%{opacity:.35}}
+.lab h3{font-family:var(--head);font-weight:700;margin:0 0 10px;font-size:1.25rem;line-height:1.25;display:flex;gap:12px;align-items:flex-start}
+.lab h3 i{color:var(--cyan);margin-top:5px;font-size:1.05rem}
 .lab p{margin:0;color:var(--muted);font-size:.97rem}
 
 /* Certs */
-.certs{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
-.certs li{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+.certs{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:18px}
+.certs li{padding:18px 22px;display:flex;align-items:center;gap:16px}
+.certs li i{color:var(--green);font-size:1.15rem;filter:drop-shadow(0 0 8px rgba(16,185,129,.6));flex:none}
 
-/* Contact */
-.contact{text-align:left}
-.contact a.mail{font-family:var(--head);font-weight:700;font-size:clamp(1.3rem,3.4vw,2.1rem);word-break:break-all}
-footer{padding:32px 0;color:var(--muted);font-size:.92rem;border-top:1px solid var(--line)}
+/* Contact: one inline line, one text size */
+.reach{display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px;margin:0;font-size:1.15rem;font-weight:500;line-height:1.4}
+.reach .lead{color:var(--muted)}
+.reach a,.reach span.item{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-size:inherit;font-weight:inherit;transition:all .3s var(--ease)}
+.reach i{color:var(--cyan);font-size:1em;filter:drop-shadow(0 0 8px rgba(0,242,254,.5))}
+.reach a:hover{color:var(--cyan);transform:translateY(-2px)}
+.reach a:hover i{filter:drop-shadow(0 0 12px rgba(0,242,254,.9))}
+footer{padding:36px 0;color:var(--muted);font-size:.92rem;border-top:1px solid var(--edge);background:rgba(11,15,25,.6)}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .stops::before{animation:none;width:100%}
+  .stops::after,.lab .status::before{animation:none;display:none}
+  .stop.next::before{animation:none}
+  *{transition-duration:.01ms!important}
+}
 </style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top">Tulasi Sri Bharathi</a>
+    <a class="brand" href="#top"><i class="fa-solid fa-database" aria-hidden="true"></i>Tulasi Sri Bharathi</a>
     <nav aria-label="Primary">
       <a href="#impact">Impact</a>
       <a href="#work">Case studies</a>
@@ -146,9 +237,9 @@ footer{padding:32px 0;color:var(--muted);font-size:.92rem;border-top:1px solid v
   <h1>Data you can trust, built to answer questions.</h1>
   <p class="lede">I’m Tulasi, a Senior Data Engineer and BI Specialist at Deloitte Consulting. I design cloud data pipelines on BigQuery and Snowflake, validate healthcare data against FHIR and HL7, and ship executive dashboards and GenAI analytics that business leaders actually use. I’m now building toward AI engineering: agentic workflows and RAG on top of well-governed data.</p>
   <div class="btns">
-    <a class="btn primary" href="#work">See my work</a>
-    <a class="btn ghost" href="https://www.linkedin.com/in/tulasi-sri-bharathi-vavilala/" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn ghost" href="mailto:bharathivavilala2001@gmail.com">Email me</a>
+    <a class="btn primary" href="#work"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i>See my work</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/tulasi-sri-bharathi-vavilala/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
+    <a class="btn ghost" href="mailto:bharathivavilala2001@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email me</a>
   </div>
 
   <div class="lineage" aria-label="Career progression">
@@ -163,24 +254,24 @@ footer{padding:32px 0;color:var(--muted);font-size:.92rem;border-top:1px solid v
 
 <!-- IMPACT -->
 <section id="impact">
-  <h2>Delivery record</h2>
+  <h2><i class="fa-solid fa-chart-line" aria-hidden="true"></i>Delivery record</h2>
   <p class="sub">Numbers from real enterprise engagements across Healthcare &amp; Life Sciences, Technology, Media &amp; Telecom, and Construction.</p>
-  <table class="record">
-    <tr><th>12+ pipelines</th><td>BigQuery ETL pipelines, with 60+ FHIR validation scripts across 6 clinical resources.</td></tr>
-    <tr><th>99% accuracy</th><td>Snowflake Cortex GenAI chatbot with 195+ verified and 390+ validation queries, recognised at a 3,000+ employee town hall.</td></tr>
-    <tr><th>2,000+ workbooks</th><td>Tableau split migration across 4 servers with zero critical errors and sign-off from 200+ stakeholders.</td></tr>
-    <tr><th>15s to 5s</th><td>Executive dashboard load time cut by 50%, which earned a company Applause Award.</td></tr>
-    <tr><th>15+ developers</th><td>Mentored across five engagements, including sub-teams of 3 to 6 people.</td></tr>
-  </table>
+  <div class="record">
+    <div class="metric"><span class="ico"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></span><span class="num">12+</span><span class="lbl">pipelines</span><p>BigQuery ETL pipelines, with 60+ FHIR validation scripts across 6 clinical resources.</p></div>
+    <div class="metric good"><span class="ico"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></span><span class="num">99%</span><span class="lbl">accuracy</span><p>Snowflake Cortex GenAI chatbot with 195+ verified and 390+ validation queries, recognised at a 3,000+ employee town hall.</p></div>
+    <div class="metric"><span class="ico"><i class="fa-solid fa-table-columns" aria-hidden="true"></i></span><span class="num">2,000+</span><span class="lbl">workbooks</span><p>Tableau split migration across 4 servers with zero critical errors and sign-off from 200+ stakeholders.</p></div>
+    <div class="metric good"><span class="ico"><i class="fa-solid fa-bolt" aria-hidden="true"></i></span><span class="num">15s to 5s</span><span class="lbl">load time</span><p>Executive dashboard load time cut by 50%, which earned a company Applause Award.</p></div>
+    <div class="metric"><span class="ico"><i class="fa-solid fa-users" aria-hidden="true"></i></span><span class="num">15+</span><span class="lbl">developers</span><p>Mentored across five engagements, including sub-teams of 3 to 6 people.</p></div>
+  </div>
 </section>
 
 <!-- CASE STUDIES -->
 <section id="work">
-  <h2>Case studies</h2>
+  <h2><i class="fa-solid fa-folder-open" aria-hidden="true"></i>Case studies</h2>
   <p class="sub">Three projects, told as problem, approach and result. Client names are withheld for confidentiality.</p>
 
   <article class="case">
-    <h3>FHIR data reconciliation on BigQuery</h3>
+    <h3><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i>FHIR data reconciliation on BigQuery</h3>
     <div class="tag">Healthcare &amp; Life Sciences · Senior Data Engineer · 2026</div>
     <dl>
       <dt>Problem</dt><dd>Clinical data had to be reconciled between an enterprise HL7 feed and Clarity, and mismatches needed to be found before Go-Live.</dd>
@@ -191,7 +282,7 @@ footer{padding:32px 0;color:var(--muted);font-size:.92rem;border-top:1px solid v
   </article>
 
   <article class="case">
-    <h3>Snowflake Cortex GenAI chatbot</h3>
+    <h3><i class="fa-solid fa-robot" aria-hidden="true"></i>Snowflake Cortex GenAI chatbot</h3>
     <div class="tag">Healthcare &amp; Life Sciences · BI Developer &amp; Data Engineer · 2025–2026</div>
     <dl>
       <dt>Problem</dt><dd>Business users needed answers from governed data without waiting on an analyst or writing SQL.</dd>
@@ -202,7 +293,7 @@ footer{padding:32px 0;color:var(--muted);font-size:.92rem;border-top:1px solid v
   </article>
 
   <article class="case">
-    <h3>Tableau split migration at enterprise scale</h3>
+    <h3><i class="fa-solid fa-chart-pie" aria-hidden="true"></i>Tableau split migration at enterprise scale</h3>
     <div class="tag">Technology, Media &amp; Telecom · BI Analyst · 2022–2025</div>
     <dl>
       <dt>Problem</dt><dd>A global client had to split its Tableau estate across two business units without breaking reports people relied on.</dd>
@@ -215,7 +306,7 @@ footer{padding:32px 0;color:var(--muted);font-size:.92rem;border-top:1px solid v
 
 <!-- EXPERIENCE -->
 <section id="experience">
-  <h2>Experience</h2>
+  <h2><i class="fa-solid fa-briefcase" aria-hidden="true"></i>Experience</h2>
   <p class="sub">Deloitte Consulting India Pvt. Ltd., Hyderabad.</p>
 
   <div class="job">
@@ -262,51 +353,55 @@ footer{padding:32px 0;color:var(--muted);font-size:.92rem;border-top:1px solid v
 
 <!-- SKILLS -->
 <section id="skills">
-  <h2>Skills</h2>
+  <h2><i class="fa-solid fa-layer-group" aria-hidden="true"></i>Skills</h2>
   <p class="sub">Grouped by how I use them, not alphabetically.</p>
   <div class="skills">
-    <div class="skill"><h3>Cloud data platforms</h3><p>Google BigQuery, Snowflake, GCP, Cloud Dataflow, Azure fundamentals</p></div>
-    <div class="skill"><h3>Data engineering</h3><p>ETL/ELT design, data modelling, STTM mapping, validation frameworks, performance tuning, Apache Airflow</p></div>
-    <div class="skill"><h3>Languages</h3><p>SQL (advanced), Python, YAML, C, C++</p></div>
-    <div class="skill"><h3>BI and visualisation</h3><p>Power BI (Desktop and Service), Tableau (Desktop and Server)</p></div>
-    <div class="skill"><h3>Delivery and leadership</h3><p>Offshore team leadership, mentoring, stakeholder management, UAT, Go-Live and hypercare ownership, Git, Agile/Scrum</p></div>
-    <div class="skill growing"><h3>AI, currently deepening</h3><p>Hands-on with Snowflake Cortex Analyst and Semantic Views. Building depth in agentic AI, RAG, embeddings and LLM evaluation.</p></div>
+    <div class="skill"><span class="ico"><i class="fa-solid fa-cloud" aria-hidden="true"></i></span><h3>Cloud data platforms</h3><p>Google BigQuery, Snowflake, GCP, Cloud Dataflow, Azure fundamentals</p></div>
+    <div class="skill"><span class="ico"><i class="fa-solid fa-sitemap" aria-hidden="true"></i></span><h3>Data engineering</h3><p>ETL/ELT design, data modelling, STTM mapping, validation frameworks, performance tuning, Apache Airflow</p></div>
+    <div class="skill"><span class="ico"><i class="fa-solid fa-code" aria-hidden="true"></i></span><h3>Languages</h3><p>SQL (advanced), Python, YAML, C, C++</p></div>
+    <div class="skill"><span class="ico"><i class="fa-solid fa-chart-column" aria-hidden="true"></i></span><h3>BI and visualisation</h3><p>Power BI (Desktop and Service), Tableau (Desktop and Server)</p></div>
+    <div class="skill"><span class="ico"><i class="fa-solid fa-people-group" aria-hidden="true"></i></span><h3>Delivery and leadership</h3><p>Offshore team leadership, mentoring, stakeholder management, UAT, Go-Live and hypercare ownership, Git, Agile/Scrum</p></div>
+    <div class="skill growing"><span class="ico"><i class="fa-solid fa-brain" aria-hidden="true"></i></span><h3>AI, currently deepening</h3><p>Hands-on with Snowflake Cortex Analyst and Semantic Views. Building depth in agentic AI, RAG, embeddings and LLM evaluation.</p></div>
   </div>
 </section>
 
 <!-- AI LAB -->
 <section id="lab">
-  <h2>AI engineering lab</h2>
+  <h2><i class="fa-solid fa-flask" aria-hidden="true"></i>AI engineering lab</h2>
   <p class="sub">Where I’m taking data engineering next. Each project pairs a data-quality habit with an AI technique. Links go live as each one ships.</p>
   <div class="lab">
     <!-- REPLACE each card with a real GitHub link and demo once built -->
-    <article><span class="status">Building next</span><h3>RAG over FHIR documentation</h3><p>Chunking, embeddings and retrieval with measured recall, so answers cite their source.</p></article>
-    <article><span class="status">Building next</span><h3>Agentic data-quality assistant</h3><p>An agent that runs validation SQL, explains mismatches and proposes fixes, with a human approving changes.</p></article>
-    <article><span class="status">Building next</span><h3>LLM evaluation harness</h3><p>Turning verified-query sets, like the one behind my Cortex chatbot, into a repeatable accuracy benchmark.</p></article>
+    <article><span class="status">Building next</span><h3><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i>RAG over FHIR documentation</h3><p>Chunking, embeddings and retrieval with measured recall, so answers cite their source.</p></article>
+    <article><span class="status">Building next</span><h3><i class="fa-solid fa-robot" aria-hidden="true"></i>Agentic data-quality assistant</h3><p>An agent that runs validation SQL, explains mismatches and proposes fixes, with a human approving changes.</p></article>
+    <article><span class="status">Building next</span><h3><i class="fa-solid fa-gauge-high" aria-hidden="true"></i>LLM evaluation harness</h3><p>Turning verified-query sets, like the one behind my Cortex chatbot, into a repeatable accuracy benchmark.</p></article>
   </div>
 </section>
 
 <!-- CERTIFICATIONS -->
 <section id="certs">
-  <h2>Certifications</h2>
+  <h2><i class="fa-solid fa-award" aria-hidden="true"></i>Certifications</h2>
   <p class="sub">&nbsp;</p>
   <ul class="certs">
-    <li>Snowflake SnowPro Core (COF-C02)</li>
-    <li>Microsoft Certified: Power BI Data Analyst Associate (PL-300)</li>
-    <li>Microsoft Certified: Azure Data Fundamentals (DP-900)</li>
-    <li>Google Cloud Associate Cloud Engineer</li>
-    <li>Google Cloud Digital Leader</li>
-    <li>Career Essentials in GenAI by Microsoft</li>
-    <li>Dataiku Core Designer</li>
+    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Snowflake SnowPro Core (COF-C02)</li>
+    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Microsoft Certified: Power BI Data Analyst Associate (PL-300)</li>
+    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Microsoft Certified: Azure Data Fundamentals (DP-900)</li>
+    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Google Cloud Associate Cloud Engineer</li>
+    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Google Cloud Digital Leader</li>
+    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Career Essentials in GenAI by Microsoft</li>
+    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Dataiku Core Designer</li>
   </ul>
 </section>
 
 <!-- CONTACT -->
 <section id="contact" class="contact">
-  <h2>Let’s talk</h2>
+  <h2><i class="fa-solid fa-paper-plane" aria-hidden="true"></i>Let’s talk</h2>
   <p class="sub">Open to conversations about data engineering, analytics platforms and applied AI roles.</p>
-  <p><a class="mail" href="mailto:bharathivavilala2001@gmail.com">bharathivavilala2001@gmail.com</a></p>
-  <p><a href="https://www.linkedin.com/in/tulasi-sri-bharathi-vavilala/" target="_blank" rel="noopener">linkedin.com/in/tulasi-sri-bharathi-vavilala</a> · Hyderabad, India</p>
+  <p class="reach">
+    <span class="lead">Reach out at</span>
+    <a href="mailto:bharathivavilala2001@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>bharathivavilala2001@gmail.com</a>
+    <a href="https://www.linkedin.com/in/tulasi-sri-bharathi-vavilala/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
+    <span class="item"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Hyderabad, India</span>
+  </p>
 </section>
 
 </div>
