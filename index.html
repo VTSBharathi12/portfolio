@@ -198,7 +198,8 @@ h2 > i.fa-solid{display:inline-flex;align-items:center;justify-content:center;wi
 .skill.growing:hover{border-color:rgba(16,185,129,.8);box-shadow:0 14px 44px rgba(0,0,0,.4),0 0 32px rgba(16,185,129,.25)}
 
 /* Lab */
-.lab{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px}
+.lab{display:grid;grid-template-columns:minmax(0,640px);gap:24px}
+.lab .chips{margin-top:22px}
 .lab article{padding:30px;border-style:dashed;border-color:rgba(255,255,255,.18)}
 .lab .status{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.85rem;color:var(--green);margin-bottom:14px}
 .lab .status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);animation:blink 2s ease-in-out infinite}
@@ -411,12 +412,11 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem;border-top:1px solid v
 <!-- AI LAB -->
 <section id="lab">
   <h2><i class="fa-solid fa-flask" aria-hidden="true"></i>AI engineering lab</h2>
-  <p class="sub">Where I’m taking data engineering next. Each project pairs a data-quality habit with an AI technique. Links go live as each one ships.</p>
+  <p class="sub">Where I’m taking data engineering next. This project pairs a data-quality habit with an AI technique. The link goes live when it ships.</p>
   <div class="lab">
-    <!-- REPLACE each card with a real GitHub link and demo once built -->
-    <article><span class="status">Building next</span><h3><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i>RAG over FHIR documentation</h3><p>Chunking, embeddings and retrieval with measured recall, so answers cite their source.</p></article>
-    <article><span class="status">Building next</span><h3><i class="fa-solid fa-robot" aria-hidden="true"></i>Agentic data-quality assistant</h3><p>An agent that runs validation SQL, explains mismatches and proposes fixes, with a human approving changes.</p></article>
-    <article><span class="status">Building next</span><h3><i class="fa-solid fa-gauge-high" aria-hidden="true"></i>LLM evaluation harness</h3><p>Turning verified-query sets, like the one I validated for a Cortex chatbot, into a repeatable accuracy benchmark.</p></article>
+    <!-- REPLACE with the real GitHub link and demo once built -->
+    <article><span class="status">Building next</span><h3><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i>RAG over FHIR documentation</h3><p>Ask a healthcare data question and get an answer that cites its source. Documents are chunked and embedded, retrieved from a vector store, and scored on measured recall.</p>
+      <div class="chips"><span class="chip">Python</span><span class="chip">Embeddings</span><span class="chip">Vector retrieval</span><span class="chip">Recall evaluation</span></div></article>
   </div>
 </section>
 
