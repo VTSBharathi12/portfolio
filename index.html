@@ -113,7 +113,7 @@ nav a.cta-nav:hover{color:#04101c;transform:translateY(-2px) scale(1.04);box-sha
 /* Sections */
 section{padding:120px 0 100px;border-top:1px solid var(--edge);scroll-margin-top:66px}
 h2{font-family:var(--head);font-weight:800;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.015em;margin:0 0 16px;line-height:1.12;display:flex;align-items:center;gap:16px}
-h2 i{display:inline-grid;place-items:center;width:46px;height:46px;font-size:1.1rem;border-radius:12px;color:var(--cyan);background:rgba(0,242,254,.08);border:1px solid rgba(0,242,254,.3);box-shadow:0 0 22px rgba(0,242,254,.2);flex:none}
+h2 > i.fa-solid{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;flex:none;font-size:1.1rem;line-height:1;text-align:center;border-radius:12px;color:var(--cyan);background:rgba(0,242,254,.08);border:1px solid rgba(0,242,254,.3);box-shadow:0 0 22px rgba(0,242,254,.2)}
 .sub{color:var(--muted);max-width:64ch;margin:0 0 56px}
 
 /* Shared glass card + hover */
@@ -169,6 +169,13 @@ h2 i{display:inline-grid;place-items:center;width:46px;height:46px;font-size:1.1
 .job li{margin-bottom:9px;opacity:.86}
 .job li::marker{color:var(--cyan)}
 @media(max-width:760px){.job{grid-template-columns:1fr;padding:24px}}
+
+/* Employer logo */
+.employer{display:flex;align-items:center;flex-wrap:wrap;gap:18px 22px;margin:0 0 56px}
+.employer .sub{margin:0}
+.logo-badge{display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 22px;background:#fff;border-radius:14px;border:1px solid rgba(255,255,255,.4);box-shadow:0 0 28px rgba(0,242,254,.15);transition:all .3s var(--ease)}
+.logo-badge:hover{transform:translateY(-3px);box-shadow:0 0 34px rgba(0,242,254,.35)}
+.logo-badge img{display:block;height:26px;width:auto}
 
 /* Skills */
 .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px}
@@ -307,7 +314,10 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem;border-top:1px solid v
 <!-- EXPERIENCE -->
 <section id="experience">
   <h2><i class="fa-solid fa-briefcase" aria-hidden="true"></i>Experience</h2>
-  <p class="sub">Deloitte Consulting India Pvt. Ltd., Hyderabad.</p>
+  <div class="employer">
+    <span class="logo-badge"><img src="deloitte-logo.svg" alt="Deloitte" onerror="this.closest('.logo-badge').style.display='none'"></span>
+    <p class="sub">Deloitte Consulting India Pvt. Ltd., Hyderabad.</p>
+  </div>
 
   <div class="job">
     <div class="meta">Mar 2026 – Present</div>
